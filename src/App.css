@@ -1,0 +1,6 @@
+.input-error{
+    border: red 3px solid;
+}
+.msg-error{
+    color: red;
+}
